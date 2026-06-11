@@ -717,16 +717,21 @@ footer {
 #splash.hidden { opacity: 0; pointer-events: none; transform: translateY(-20px); }
 .splash-logo {
   font-family: 'Playfair Display', serif;
-  font-size: 3.5rem; font-weight: 700; letter-spacing: 0.18em;
+  font-size: clamp(1.5rem, 9vw, 3.5rem); font-weight: 700;
+  letter-spacing: clamp(0.06em, 2vw, 0.18em);
   color: var(--ivory); text-align: center;
+  padding: 0 1.5rem; line-height: 1.2;
+  word-break: break-word;
 }
-.splash-logo span { color: var(--wave); }
+.splash-logo span { color: var(--wave); display: block; }
 .splash-sub {
-  font-size: 0.65rem; letter-spacing: 0.45em; text-transform: uppercase;
+  font-size: clamp(0.5rem, 2.5vw, 0.65rem); letter-spacing: clamp(0.15em, 3vw, 0.45em);
+  text-transform: uppercase; text-align: center;
   color: var(--text-dim); font-family: 'Jost', sans-serif;
+  padding: 0 1rem;
 }
 .splash-wave {
-  width: 120px; height: 3px; position: relative; overflow: hidden;
+  width: clamp(60px, 30vw, 120px); height: 3px; position: relative; overflow: hidden;
   background: rgba(255,255,255,0.05); border-radius: 3px;
 }
 .splash-wave-inner {
